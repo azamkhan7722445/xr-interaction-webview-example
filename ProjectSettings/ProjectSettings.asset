@@ -818,6 +818,7 @@ PlayerSettings:
   webWasm2023: 0
   scriptingDefineSymbols:
     Android: VUPLEX_XR_INTERACTION_TOOLKIT;VUPLEX_OCULUS
+    Standalone: VUPLEX_XR_INTERACTION_TOOLKIT;VUPLEX_OCULUS
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:
